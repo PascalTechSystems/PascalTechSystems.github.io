@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pascal | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <div class="logo"><span>Portfolio</span></div>
+
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">Über Mich</a>
+        <a href="#projects">Projekte</a>
+        <a href="#skills">Fähigkeiten</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="small-title">Hallo, ich bin</p>
+        <h1>Pascal Arndt</h1>
+        <h2>Angehender Anwendungsentwickler</h2>
+        <p class="hero-description">
+          Aktuell absolviere ich eine Umschulung zum Fachinformatiker für Anwendungsentwicklung und setze mein Wissen direkt in praxisnahen Projekten um  
+          mit Fokus auf strukturierte Entwicklung, sauberen Code und stetige Verbesserung.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#about" class="btn primary-btn">Mehr über mich</a>
+          <a href="#projects" class="btn secondary-btn">Projekte ansehen</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profil.jpg" alt="Profilbild von Pascal" />
+      </div>
+    </div>
+
+   <div class="hero-wave">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path d="M0,80 C240,40 420,20 720,28 C980,34 1180,56 1440,82 L1440,120 L0,120 Z"></path>
+  </svg>
+</div>
+  </section>
+
+  <!-- Über Mich -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Über Mich</h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+          Ich befinde mich aktuell in der Umschulung zum Fachinformatiker für Anwendungsentwicklung und entwickle meine Fähigkeiten in der Softwareentwicklung kontinuierlich weiter. Dabei verbinde ich theoretisches Wissen mit praxisnahen Projekten und sammle gezielt praktische Erfahrung.
+
+          Ich arbeite strukturiert, analytisch und lösungsorientiert, mit dem Anspruch, Probleme nicht nur zu lösen, sondern nachhaltig zu verstehen. Mein Fokus liegt auf nachvollziehbaren, klar aufgebauten Lösungen und einer sauberen Umsetzung.
+
+          Aktuell vertiefe ich meine Kenntnisse in den Bereichen Softwareentwicklung, Datenbanken und Anwendungslogik durch eigene Projekte, die sich an realen Anforderungen orientieren.
+
+          </p>
+
+          <p>
+           Stärken:
+
+          Strukturierte und zielorientierte Arbeitsweise
+          Schnelle Einarbeitung in neue Technologien
+          Praxisorientiertes, eigenständiges Lernen
+          Fokus auf saubere und verständliche Lösungen
+
+          Mein Ziel ist es, mich als Anwendungsentwickler weiterzuentwickeln und langfristig an professionellen Softwareprojekten mitzuwirken.
+          </p>
+
+          <a href="#contact" class="btn primary-btn">Mehr erfahren</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projekte -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Meine Projekte</h2>
+        <p>Ausgewählte Arbeiten</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="images/projekt1.png" alt="Projekt 1" />
+          <div class="project-card-content">
+            <h3>Text basierts Spiel</h3>
+            <p>
+              Eine text basiertes Spiel mit entscheidungs Prinzip.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/coming-soon.png" alt="Coming Soon">
+          <div class="project-card-content">
+            <h3></h3>
+            <p>
+              Coming Soon
+            </p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/coming-soon.png" alt="Coming Soon">
+          <div class="project-card-content">
+            <h3></h3>
+            <p>
+            
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-button">
+        <a href="#contact" class="btn primary-btn">Alle Projekte</a>
+      </div>
+    </div>
+
+    <div class="wave wave-top-light"></div>
+    <div class="wave wave-bottom-dark"></div>
+  </section>
+
+  <!-- Fähigkeiten -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-heading light">
+        <h2>Fähigkeiten</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <i class="fas fa-code"></i>
+          <span>C# / Phyton</span>
+        </div>
+
+        <div class="skill-box">
+          <i class="fab fa-html5"></i>
+          <span>HTML & CSS</span>
+        </div>
+
+        <div class="skill-box">
+          <i class="fab fa-js"></i>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="skill-box">
+          <i class="fas fa-database"></i>
+          <span>Datenbanken</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Kontakt</h2>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-text">
+          <p>
+            Auf der Suche nach einem motivierten Praktikanten? Schreiben Sie mir -
+            ich freue mich auf Ihre Nachricht.
+          </p>
+
+          <a href="mailto:deine-mail@example.com" class="btn primary-btn">
+            Nachricht senden
+          </a>
+        </div>
+
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span>parndt99@yahoo.com</span>
+          </div>
+
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <span>+49 178/1538939</span>
+          </div>
+
+          <div class="contact-card">
+            <i class="fas fa-location-dot"></i>
+            <span>Gladbeck, Deutschland</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Pascal. Alle Rechte vorbehalten.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
